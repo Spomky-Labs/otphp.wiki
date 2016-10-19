@@ -1,6 +1,3 @@
-# Questions & Answers
-
-
 ## What should I store in my server database
 
 ### The Situation
